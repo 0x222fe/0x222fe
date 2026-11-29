@@ -5,11 +5,11 @@
 <!--START_SECTION:wakaweekly-->
 
 ```txt
-From: 20 November 2026 - To: 27 November 2026
+From: 21 November 2026 - To: 28 November 2026
 
-Total Time: 23 hrs 5 mins
+Total Time: 32 hrs 48 mins
 
-Other         6 hrs 2 mins          ██████▓░░░░░░░░░░░░░░░░░░   26.18 %
+Other         8 hrs 48 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.87 %
 ```
 
 <!--END_SECTION:wakaweekly-->
