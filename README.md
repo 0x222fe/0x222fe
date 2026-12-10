@@ -5,15 +5,15 @@
 <!--START_SECTION:wakaweekly-->
 
 ```txt
-From: 01 December 2026 - To: 08 December 2026
+From: 02 December 2026 - To: 09 December 2026
 
-Total Time: 40 hrs 8 mins
+Total Time: 33 hrs 17 mins
 
-Vue            7 hrs 25 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.48 %
-Go             5 hrs 53 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.66 %
-Markdown       5 hrs 6 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   12.72 %
-Other          5 hrs 2 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.55 %
-TypeScript     4 hrs 34 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.38 %
+Vue           7 hrs 10 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.54 %
+Go            5 hrs 52 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.65 %
+TypeScript    4 hrs 7 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.41 %
+C#            3 hrs 28 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.43 %
+Other         2 hrs 59 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.98 %
 ```
 
 <!--END_SECTION:wakaweekly-->
